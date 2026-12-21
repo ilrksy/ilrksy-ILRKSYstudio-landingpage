@@ -17,6 +17,23 @@ A typography-led studio portfolio. Visitors can scan the project grid, open a ca
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![ILRKSY Editorial Studio](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Open the project grid and choose a case study.
+2. Close the detail view and choose a second project.
+3. Open the inquiry drawer, then dismiss it and confirm the grid remains in place.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
